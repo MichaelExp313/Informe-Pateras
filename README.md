@@ -1,6 +1,6 @@
 # 🛟 Informe Patera
 
-Aplicación web para generar el **mensaje inicial** de cada patera y gestionar sus **fotos** (UF y Menas), con base de datos local por patera. Se instala en el móvil como una app y **no necesita servidor**: todos los datos se guardan en el propio dispositivo.
+Aplicación web para generar el **mensaje inicial** y el **mensaje final** de cada patera y gestionar sus **fotos** (UF y Menas), con base de datos local por patera. Se instala en el móvil como una app y **no necesita servidor**: todos los datos se guardan en el propio dispositivo.
 
 > **Archivo de la app:** `index.html` (un único archivo).
 
@@ -10,8 +10,8 @@ Aplicación web para generar el **mensaje inicial** de cada patera y gestionar s
 
 1. [Instalar la app en el móvil](#1-instalar-la-app-en-el-móvil)
 2. [Pantalla inicial y pateras](#2-pantalla-inicial-y-pateras)
-3. [Mensaje inicial: rellenar los campos](#3-mensaje-inicial-rellenar-los-campos)
-4. [Finalizar y compartir el mensaje](#4-finalizar-y-compartir-el-mensaje)
+3. [Mensaje inicial y mensaje final: rellenar los campos](#3-mensaje-inicial-y-mensaje-final-rellenar-los-campos)
+4. [Finalizar y compartir los mensajes](#4-finalizar-y-compartir-los-mensajes)
 5. [Fotos: UF y Menas](#5-fotos-uf-y-menas)
 6. [Finalizar las fotos y crear el ZIP](#6-finalizar-las-fotos-y-crear-el-zip)
 7. [Enviar un ZIP descargado (Chrome y Safari)](#7-enviar-un-zip-descargado-chrome-y-safari)
@@ -77,15 +77,26 @@ Así tendrás un icono junto a tus demás apps, sin abrir el navegador cada vez.
 | Opción del menú | Para qué sirve |
 |---|---|
 | 🗂 Pateras | Lista, crear y cambiar de patera |
-| 📝 Mensaje inicial | Rellenar y compartir el informe |
+| 📝 Mensaje inicial | Datos básicos de la llegada y primer aviso |
+| 📋 Mensaje final | Informe completo (trae los datos del inicial) |
 | 📷 Fotos | Fotos UF y Menas y ZIP |
 | 🗑 Borrar pateras | Eliminar datos y fotos del móvil |
 
 ---
 
-## 3. Mensaje inicial: rellenar los campos
+## 3. Mensaje inicial y mensaje final: rellenar los campos
 
-Abre **☰ → Mensaje inicial**. Todo se **guarda solo** mientras escribes.
+Cada patera tiene **dos mensajes**. Todo se **guarda solo** mientras escribes.
+
+| Mensaje | Qué lleva |
+|---|---|
+| **📝 Mensaje inicial** (☰ → Mensaje inicial) | Solo los datos básicos: embarcación, lugar, fecha y hora de llegada, avistamiento, requirente, totales (personas, menores, menas, menas varones y mujeres, mujeres y hombres adultos, fallecidos, traslados al hospital), datos del viaje, rescate, embarcación, motores, nacionalidad y médico. |
+| **📋 Mensaje final** (☰ → Mensaje final) | Todos los campos: además de los anteriores, pulseras de indubitados/dubitados, MEAS, unidades familiares y vinculadas y pulseras al hospital. |
+
+> 🔁 **Los datos pasan solos al mensaje final.** Lo que escribas en el inicial ya aparece en el final: allí solo añades o corriges lo que haga falta. Son los mismos datos, así que si cambias algo en el final también se ve en el inicial. Al final del mensaje inicial tienes el botón **Ir al mensaje final →**.
+
+En **DATOS VIAJE** los campos son **Lugar de Salida** y **Fecha salida de origen** (en los dos mensajes).
+
 
 - **Selectores con "Otro":** en *Lugar de llegada*, *Requirente* y *Motores*, si eliges "Otro" aparece un cuadro para escribirlo.
 - **Cantidades:** solo números. Los campos de pulseras aparecen un poco a la derecha, dentro de su categoría (por ejemplo, dentro de *Menas varones*).
@@ -105,9 +116,9 @@ Abre **☰ → Mensaje inicial**. Todo se **guarda solo** mientras escribes.
 
 ---
 
-## 4. Finalizar y compartir el mensaje
+## 4. Finalizar y compartir los mensajes
 
-1. Pulsa **Finalizar mensaje inicial** (al final de la pantalla).
+1. Pulsa **Finalizar mensaje inicial** o **Finalizar mensaje final** (al final de cada pantalla). Los dos funcionan igual.
 2. **Aviso de totales:** la app comprueba que
 
    `TOTAL PERSONAS = TOTAL MENORES + MUJERES ADULTAS + HOMBRES ADULTOS`
@@ -134,27 +145,37 @@ Abre **☰ → Mensaje inicial**. Todo se **guarda solo** mientras escribes.
 
 ## 5. Fotos: UF y Menas
 
-Abre **☰ → Fotos**. Hay cuatro zonas, en este orden: **Fotos UF**, **Fotos hoja de filiación UF**, **Fotos Menas** y **Fotos hoja de filiación MENAS**.
+Abre **☰ → Fotos**. Hay dos zonas: **Fotos UF** y **Fotos Menas**. La hoja de filiación ya no tiene zona propia: se añade **debajo de cada foto**.
 
 1. **📷 Hacer foto:** abre la cámara. La primera vez, el móvil pide permiso: pulsa **Permitir**.
 2. **🖼 Añadir desde la galería:** elige una o varias fotos que ya tengas.
-3. **Escribe el nombre** en el cuadro de debajo de cada foto:
+3. **Escribe el nombre** en el cuadro de al lado de cada foto:
 
 | Zona | Título del cuadro | Ejemplos |
 |---|---|---|
-| **UF** y su hoja de filiación | Introducir N°UF-N°Foto | `1-1`, `2-1`, `2-2`, `3-1` |
-| **Menas** y su hoja de filiación | Introducir N°Pulsera menor | `1`, `2` |
+| **UF** | Introducir N°UF-N°Foto | `1-1`, `2-1`, `2-2`, `3-1` |
+| **Menas** | Introducir N°Pulsera menor | `1`, `2` |
 
-4. **Tipo de menor (solo Menas y su hoja de filiación):** debajo del nombre de cada foto hay un selector. Elige **Menor Indubitado** o **Menor Dubitado**. Mientras no lo elijas, el selector se ve con borde rojo.
-5. **✕ (roja):** quita una foto.
+4. **Tipo de menor (solo Menas):** debajo del nombre de cada foto hay un selector. Elige **Menor Indubitado** o **Menor Dubitado**. Mientras no lo elijas, el selector se ve con borde rojo. Su hoja de filiación va con el mismo tipo.
+5. **✕ (roja):** quita una foto. Si es una foto con hoja de filiación, se quita también su hoja.
+6. **Ver una foto en grande:** toca la miniatura. Se abre a pantalla completa: **pellizca** para hacer zoom, arrastra con un dedo para moverte y toca dos veces para volver al tamaño normal. Cierra con **✕ Cerrar** o con el botón Atrás.
+
+### 📄 Hoja de filiación
+
+| Zona | Cómo se añade | Cómo se llama |
+|---|---|---|
+| **Menas** | Debajo de cada foto aparecen **📷 Hoja de filiación** y **🖼 Galería**. Una hoja por menor (si añades otra, sustituye a la anterior). | Automático: el número de pulsera de su foto + `hoja de filiación`. Foto `1` → `1 hoja de filiación`. Si cambias el número de la foto, cambia también el de la hoja. |
+| **UF** | Debajo de cada foto aparecen **📷 Hoja de filiación** y **🖼 Galería**; después, **📷 Añadir otra hoja**. Puedes añadir **varias**. | Escribes el título de cada hoja y la app le añade `hoja de filiación` al final. Título `1-1 padre` → `1-1 padre hoja de filiación`. Si lo dejas vacío, usa el nombre de la foto. |
 
 > ⚠️ El archivo se llamará **exactamente** como lo escribas. Si dejas una foto sin nombre, se guardará como `sin_nombre_1`, `sin_nombre_2`… Si repites un nombre en la misma carpeta, se añade `_2` para no perder ninguna.
+
+> ℹ️ En pateras creadas con la versión anterior, las fotos que estaban en las antiguas zonas de hoja de filiación aparecen como **hoja de filiación suelta** y salen en el ZIP con su nombre + `hoja de filiación`.
 
 ---
 
 ## 6. Finalizar las fotos y crear el ZIP
 
-1. Pulsa **Finalizar y descargar ZIP** (pon nombre a todas las fotos y clasifica las de menores antes). Si alguna foto de menores no tiene tipo, la app avisa: **Volver a clasificar** o **Crear ZIP de todos modos** (las no clasificadas van sueltas en su carpeta).
+1. Pulsa **Finalizar y descargar ZIP** (pon nombre a todas las fotos y clasifica las de menores antes). Si alguna foto de menores no tiene tipo, la app avisa: **Volver a clasificar** o **Crear ZIP de todos modos** (las no clasificadas van sueltas en la carpeta Menas, con su hoja de filiación).
 2. Espera unos segundos: el botón muestra *Comprimiendo…*
 3. Aparece la ventana del ZIP con el botón **⬇ Descargar ZIP** y un aviso de lo que hacer después.
 4. **Correo de destino (opcional):** encima del botón final hay un cuadro con el correo de destino ya puesto (`hierro.extranjeria@policia.es`), una **×** roja para vaciarlo y un botón **Copiar** para pegarlo al enviar. Se guarda en el móvil.
@@ -164,22 +185,21 @@ El archivo se llama **`Fotos Patera X UF+MENAS.zip`**, donde X es el número de 
 
 ### Qué contiene el ZIP
 
+Cada hoja de filiación va en la **misma carpeta** que su foto:
+
 ```
 Fotos/
 ├── UF/
 │   ├── 1-1.jpg
-│   └── Hoja de filiación UF/
-│       └── 1-1.jpg
+│   ├── 1-1 padre hoja de filiación.jpg
+│   └── 1-2 hijo hoja de filiación.jpg
 └── Menas/
     ├── Menores Indubitados/
-    │   └── 1.jpg
-    ├── Menores Dubitados/
-    │   └── 2.jpg
-    └── Hoja de filiación MENAS/
-        ├── Menores Indubitados/
-        │   └── 1.jpg
-        └── Menores Dubitados/
-            └── 2.jpg
+    │   ├── 1.jpg
+    │   └── 1 hoja de filiación.jpg
+    └── Menores Dubitados/
+        ├── 2.jpg
+        └── 2 hoja de filiación.jpg
 ```
 
 ---
@@ -249,5 +269,21 @@ El ZIP se descarga en el móvil. Así lo envías por correo o WhatsApp:
 
 - App de un solo archivo HTML, sin servidor.
 - Datos y fotos guardados localmente en el navegador (IndexedDB).
-- El ZIP se genera en el móvil con [JSZip](https://stuk.github.io/jszip/) (cargado desde cdnjs).
+- El ZIP se genera en el móvil con [JSZip](https://stuk.github.io/jszip/) (incluido en `jszip.min.js`, funciona sin internet).
 - Para compartir se usa la función de compartir del sistema (Web Share API) cuando está disponible.
+
+---
+
+## 📱 Versión APK (Android)
+
+La carpeta `android/` contiene la app para Android (`InformePatera.apk`). Lleva la misma app web **dentro**, así que funciona sin internet, y añade:
+
+- **📤 Compartir ZIP** directamente a WhatsApp, correo, etc. (sin pasar por Descargas), o **⬇ Guardar en Descargas**.
+- **Compartir mensaje** con el menú nativo de Android.
+- Las fotos de la cámara se guardan solo dentro de la app (no aparecen en la galería).
+- Botón **Atrás** del móvil: cierra ventanas, vuelve a la lista de pateras y, al final, sale.
+
+**Instalar:** pasa el `.apk` al móvil, ábrelo y permite *Instalar apps de origen desconocido* cuando lo pida. Requiere Android 10 o superior.
+
+**Recompilar** (tras cambiar `index.html`): con el Android SDK (platform 35 y build-tools 35.0.0) y Java instalados,
+`ANDROID_HOME=/ruta/al/sdk android/build.sh .` — necesita la clave `informe-patera.keystore` en `android/` para que el móvil acepte la actualización sin desinstalar (si se desinstala, se pierden las pateras guardadas). Sube `VERSION_CODE` en cada versión: `VERSION_CODE=2 VERSION_NAME=1.1 android/build.sh .`

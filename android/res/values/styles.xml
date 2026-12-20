@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:colorPrimary">@color/azul</item>
+        <item name="android:colorAccent">@color/azul</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <color name="azul">#0a5cc2</color>
+    <color name="fondo">#f4f6f9</color>
+    <color name="icono_fondo">#1268d4</color>
+</resources>

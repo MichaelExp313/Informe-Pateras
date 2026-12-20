@@ -1,6 +1,6 @@
 // Service worker de Informe Patera: permite instalar la app y abrirla sin conexión.
-const CACHE = 'informe-patera-v2';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE = 'informe-patera-v4';
+const SHELL = ['./', './index.html', './jszip.min.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -18,7 +18,7 @@ self.addEventListener('fetch', e => {
   if (r.method !== 'GET') return;
   e.respondWith(
     fetch(r).then(res => {
-      if (res.ok && (new URL(r.url).origin === location.origin || r.url.includes('jszip'))) {
+      if (res.ok && (new URL(r.url).origin === location.origin)) {
         const copy = res.clone();
         caches.open(CACHE).then(c => c.put(r, copy));
       }
